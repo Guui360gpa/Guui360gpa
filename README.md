@@ -119,25 +119,3 @@ Full-stack application for querying vehicle information through the FIPE API.
 - **PostgreSQL** — Alura.
 
 Currently expanding my knowledge in automated testing with JUnit and Mockito, software architecture, and back-end development best practices.
-
----
-
-## 📈 Currently Improving
-
-- Automated testing with JUnit and Mockito.
-- Software architecture and design patterns.
-- Spring Boot and Spring Security.
-- Database modeling and SQL.
-- Docker and application deployment.
-
----
-
-<div align="center">
-
-### 🤝 Let's Connect!
-
-I'm always open to connecting with developers, exchanging knowledge, and exploring opportunities in software development.
-
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-paiva-alves/)
-
-</div>
