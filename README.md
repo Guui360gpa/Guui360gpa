@@ -1,121 +1,180 @@
- <div align="center">
+<!-- ===================== CABEÇALHO ===================== -->
+<div align="center">
 
-# 👋 Hi, I'm Guilherme!
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:1F6FEB&height=210&section=header&text=Guilherme%20Paiva%20Alves&fontSize=44&fontColor=FFFFFF&fontAlignY=36&desc=Backend%20Java%20%E2%80%A2%20Dados%20e%20BI&descSize=18&descAlignY=56" width="100%" alt="Guilherme Paiva Alves — Backend Java • Dados & BI"/>
 
-### Back-end Developer | Java & Spring Boot
+<a href="https://github.com/Guui360gpa">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=900&color=1F6FEB&center=true&vCenter=true&width=640&lines=Construo+APIs+REST+com+Java+e+Spring+Boot;Transformo+dados+em+decis%C3%B5es;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI" alt="Typing SVG"/>
+</a>
 
-Building RESTful APIs and continuously improving my software development skills.
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/guilherme-paiva-alves/)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Guui360gpa)
+<a href="https://www.linkedin.com/in/guilherme-paiva-alves/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:guipaiva.alves14@gmail.com"><img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<img src="https://img.shields.io/badge/Osasco,%20SP-161B22?style=for-the-badge&logo=googlemaps&logoColor=1F6FEB" alt="Osasco, SP"/>
 
 </div>
 
----
+<br/>
 
-## 👨‍💻 About Me
+## 👨‍💻 Sobre mim
 
-I'm a Back-end Developer focused on the Java ecosystem, particularly Java and Spring Boot.
+Sou estudante de **Desenvolvimento de Software Multiplataforma na FATEC Osasco** e trabalho em duas frentes: **back-end com Java e Spring Boot** e **análise de dados com SQL, Python e Power BI**.
 
-I have practical experience developing RESTful APIs, integrating relational databases, consuming external APIs, and applying software development best practices.
+- 🔧 Desenvolvo **APIs REST** com Spring Boot, Spring Security + JWT, JPA/Hibernate e Docker
+- 📊 Escrevo **SQL avançado** (procedures, triggers, views, CTEs, índices) e monto indicadores em **Excel e Power BI**
+- 🧱 Aplico **POO, SOLID, Design Patterns** e arquitetura em camadas (Controller → Service → Repository)
+- 🤖 Uso **IA no fluxo de desenvolvimento** (Claude Code, Codex, Gemini) com Prompt e Context Engineering
 
-Throughout my projects, I've explored different application architectures, authentication and authorization mechanisms, data persistence, and containerization with Docker.
+<br/>
 
-I'm continuously developing my technical skills through hands-on projects, professional training, and studies focused on writing clean, maintainable, and reliable code.
+## 🧭 Áreas de atuação
 
-**Currently focused on:** Java, Spring Boot, REST APIs, software architecture, and automated testing.
+<table>
+  <tr>
+    <th width="50%">☕ Backend Java</th>
+    <th width="50%">📊 Dados & BI</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      • APIs REST com Spring Boot<br/>
+      • Segurança com Spring Security + JWT<br/>
+      • Persistência com JPA / Hibernate<br/>
+      • Docker, Swagger e testes (JUnit 5, Mockito)
+    </td>
+    <td valign="top">
+      • Modelagem e consultas SQL avançadas<br/>
+      • SQL Server / T-SQL (procedures, triggers, views)<br/>
+      • Python para automação e tratamento de dados<br/>
+      • Excel e Power BI para indicadores e dashboards
+    </td>
+  </tr>
+</table>
 
-## 🛠️ Tech Stack
+<br/>
 
-### ☕ Languages
+## 🛠️ Tecnologias
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<div align="center">
 
-### 🌱 Frameworks & Libraries
+<img src="https://skillicons.dev/icons?i=java,spring,maven,postgres,mysql,docker,python,git,github,postman,idea,html,css,js,ts,react&perline=8" alt="Tecnologias"/>
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Data JPA](https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
+<br/><br/>
 
-### 🗄️ Databases
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-78A641?style=flat-square)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+</div>
 
-### 🏗️ Concepts & Practices
+<br/>
 
-![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![OOP](https://img.shields.io/badge/OOP-007396?style=for-the-badge&logo=openjdk&logoColor=white)
-![SOLID](https://img.shields.io/badge/SOLID-FF4500?style=for-the-badge)
-![Design Patterns](https://img.shields.io/badge/Design_Patterns-0052CC?style=for-the-badge)
-![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
-![Clean Code](https://img.shields.io/badge/Clean_Code-4B0082?style=for-the-badge)
-
-### 🔧 Tools & DevOps
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-
-### 🧪 Testing
-
-![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
-![Mockito](https://img.shields.io/badge/Mockito-78A641?style=for-the-badge&logo=mockito&logoColor=white)
-
----
-
-## 🚀 Featured Projects
+## 🚀 Projetos em destaque
 
 ### 🎓 [Sistema de Gestão Acadêmica API](https://github.com/Guui360gpa/sistema-gestao-academica-api)
 
-Academic management system developed with Java and Spring Boot.
+API para gerenciar alunos, professores, cursos, turmas e matrículas de uma instituição de ensino.
 
-- RESTful API for managing students, teachers, courses, classes, and enrollments.
-- Authentication and role-based authorization using Spring Security and JWT.
-- Relational database integration with PostgreSQL.
-- Front-end integration.
-- Containerization and service orchestration with Docker Compose.
+- 🔐 **v3.0:** autenticação com Spring Security + JWT e controle de acesso por papéis (`ADMIN` / `USUARIO`)
+- 🧠 Regras de negócio: bloqueia matrícula duplicada na mesma turma e exclusão de registros com vínculos ativos
+- 🗂️ Cancelamento por status (`ATIVA` / `CANCELADA`), preservando o histórico do aluno
+- 🖥️ Front-end em HTML, CSS e JavaScript puro consumindo a API
+- 🐳 PostgreSQL orquestrado com Docker Compose
 
-**Technologies:** Java, Spring Boot, Spring Security, Spring Data JPA, PostgreSQL, JWT, Docker, Docker Compose.
-
-### 🏦 [NovaBank API](https://github.com/Guui360gpa/novabank-api)
-
-A digital banking simulation developed with Java and Spring Boot.
-
-- Customer and bank account management.
-- Deposits, withdrawals, and PIX transfers.
-- PIX key management and transaction history.
-- Layered architecture and relational database persistence.
-- API documentation with Swagger/OpenAPI.
-
-**Technologies:** Java 21, Spring Boot, Spring Data JPA, Hibernate, PostgreSQL, Swagger/OpenAPI.
-
-### 🚗 Consulta FIPE
-
-Full-stack application for querying vehicle information through the FIPE API.
-
-- RESTful backend developed with Java and Spring Boot.
-- Integration with an external API.
-- Vehicle search by category, brand, model, and year.
-- Front-end developed with React and TypeScript.
-
-**Technologies:** Java, Spring Boot, React, TypeScript, REST API.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 ---
 
-## 📚 Certifications & Continuous Learning
+### 🏦 [NovaBank — Banco Digital API](https://github.com/Guui360gpa/novabank-api)
 
-- **Oracle Java Foundations** — Oracle.
-- **Java: Data Persistence and Queries with Spring Data JPA** — Alura.
-- **SOLID with Java: Object-Oriented Programming Principles** — Alura.
-- **Git and GitHub: Repository, Commits and Version Control** — Alura.
-- **PostgreSQL** — Alura.
+API REST de banco digital: clientes, contas, depósito, saque, extrato e histórico de transações.
 
-Currently expanding my knowledge in automated testing with JUnit and Mockito, software architecture, and back-end development best practices.
+- ⚡ Módulo de transferência **PIX** com gerenciamento de chaves PIX
+- 🏗️ Arquitetura em camadas (Controller → Service → Repository)
+- ✅ Validação com Bean Validation e segurança com JWT
+- 📖 Documentação interativa com Swagger / OpenAPI
+
+![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+---
+
+### 🛒 [Conecta_Comercio — Banco de Dados Relacional](https://github.com/Guui360gpa/dbConecta_Comercio)
+
+Banco de dados relacional para um cenário comercial, com foco em integridade, consistência e gerenciamento de dados.
+
+- 🧩 Modelagem relacional com JOINs, Views e CTEs
+- ⚙️ Stored Procedures, User-Defined Functions e Triggers
+- 🔄 Transações e tratamento de erros
+- 🛡️ Permissões, backup e otimização com índices
+
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![T-SQL](https://img.shields.io/badge/T--SQL-0078D4?style=flat-square)
+![SSMS](https://img.shields.io/badge/SSMS-5C2D91?style=flat-square)
+
+<br/>
+
+<div align="center">
+
+**[📂 Ver todos os repositórios →](https://github.com/Guui360gpa?tab=repositories)**
+
+</div>
+
+<br/>
+
+## 🎓 Formação e certificações
+
+**Tecnólogo em Desenvolvimento de Software Multiplataforma** — FATEC Osasco · 2026 – 2028 *(cursando)*
+
+<details>
+<summary><b>📜 Ver cursos e certificações</b></summary>
+<br/>
+
+| Curso | Instituição | Status |
+|---|---|---|
+| Carreira Backend Java | Alura | 🟡 Em andamento |
+| Java Foundations | Oracle | ✅ Concluído |
+| Formação Avançando em Java | Alura | ✅ Concluído |
+| Java: Persistência de dados e consultas com Spring Data JPA | Alura | ✅ Concluído |
+| SOLID com Java | Alura | ✅ Concluído |
+| PostgreSQL / SQL e Banco de Dados | Alura | ✅ Concluído |
+| Git e GitHub | Alura | ✅ Concluído |
+| Excel e Power BI | Fundação Bradesco | ✅ Concluído |
+| Lógica de Programação e Python | SENAC | ✅ Concluído |
+| Python | Curso em Vídeo | ✅ Concluído |
+| HTML5 e CSS3 | Curso em Vídeo | ✅ Concluído |
+
+</details>
+
+<br/>
+
+## 📫 Contato
+
+<div align="center">
+
+Quer trocar uma ideia sobre back-end Java, dados ou algum projeto? Me chame!
+
+<br/>
+
+<a href="https://www.linkedin.com/in/guilherme-paiva-alves/"><img src="https://img.shields.io/badge/LinkedIn-guilherme--paiva--alves-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:guipaiva.alves14@gmail.com"><img src="https://img.shields.io/badge/Gmail-guipaiva.alves14-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,100:0D1117&height=110&section=footer" width="100%" alt=""/>
